@@ -1523,9 +1523,9 @@ dependencies = [
 
 [[package]]
 name = "tame-index"
-version = "0.27.1"
+version = "0.28.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b32103d3a9374577a5f9762efcd22b6465885c5a4d13b6d7624be603e0d55013"
+checksum = "053011fe3b9719c7a00b4a5d45723963d6738dd4d4d4d62b23a5f995b631a146"
 dependencies = [
  "camino",
  "http",
